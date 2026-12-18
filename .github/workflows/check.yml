@@ -1,0 +1,18 @@
+name: Check approved item task
+on: [push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: sebasn85/WaldorfshopTranslations
+          ref: 4b189f37fe331b3763402e074b66869319c63123
+          path: engine
+      - name: PHP syntax
+        run: find src -name '*.php' -print0 | xargs -0 -n1 php -l
+      - name: Translation worker regression checks
+        run: php engine/tests/run.php
