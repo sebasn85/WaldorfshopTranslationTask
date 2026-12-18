@@ -1,7 +1,7 @@
 {
   "name": "WaldorfshopTranslationTask",
   "namespace": "WaldorfshopTranslationTask",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "type": "general",
   "license": "proprietary",
   "isClosedSource": true,
@@ -9,9 +9,9 @@
   "description": "User-approved one-off article translation, no routes or cron.",
   "serviceProvider": "WaldorfshopTranslationTask\\TaskServiceProvider",
   "require": {
-    "WaldorfshopTranslations": ">=0.6.0"
+    "WaldorfshopTranslations": ">=0.6.4"
   },
   "runOnBuild": [
-    "WaldorfshopTranslationTask\\Migrations\\RecoverApprovedItem"
+    "WaldorfshopTranslationTask\\Migrations\\ResumePreparedItem"
   ]
 }
