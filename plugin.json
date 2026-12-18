@@ -1,7 +1,7 @@
 {
   "name": "WaldorfshopTranslationTask",
   "namespace": "WaldorfshopTranslationTask",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "type": "general",
   "license": "proprietary",
   "isClosedSource": true,
@@ -12,6 +12,6 @@
     "WaldorfshopTranslations": ">=0.6.8"
   },
   "runOnBuild": [
-    "WaldorfshopTranslationTask\\Migrations\\FinishLocalizedItem"
+    "WaldorfshopTranslationTask\\Migrations\\BoundedResumeItem"
   ]
 }
